@@ -1,0 +1,185 @@
+<title>Mridul Khan</title>
+<meta name="claude:search" content="Personal portfolio website of Mridul Khan, a Class 10 student born in 2011. One page with a photo, a short introduction and a fact sheet of personal details. Clean, quiet layout in deep blue and leaf green, with a light and a dark theme. Also called a personal site or student portfolio.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single-screen introduction (text left, photo right), then a ruled fact sheet like a school record card. Boldness lives in the name; everything else stays quiet. */
+:root {
+  --bg: #eef1f4;
+  --surface: #ffffff;
+  --ink: #14233d;
+  --ink-soft: #4a5a72;
+  --rule: #cdd5df;
+  --accent: #4f7a2e;
+  --accent-ink: #ffffff;
+  --band: #1c3157;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1a2c;
+    --surface: #16243b;
+    --ink: #e9eef5;
+    --ink-soft: #a3b1c6;
+    --rule: #2c3d58;
+    --accent: #9cc977;
+    --accent-ink: #0f1a2c;
+    --band: #0a1322;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1a2c;
+  --surface: #16243b;
+  --ink: #e9eef5;
+  --ink-soft: #a3b1c6;
+  --rule: #2c3d58;
+  --accent: #9cc977;
+  --accent-ink: #0f1a2c;
+  --band: #0a1322;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0;
+}
+.wrap { max-width: 1040px; margin: 0 auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* top bar */
+.bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding-block: 20px; border-bottom: 1px solid var(--rule);
+}
+.mark { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; text-decoration: none; letter-spacing: -0.01em; }
+.bar nav { display: flex; gap: 22px; }
+.bar nav a {
+  font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase;
+  text-decoration: none; color: var(--ink-soft); padding-block: 6px;
+}
+.bar nav a:hover { color: var(--ink); }
+
+/* intro */
+.intro {
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(28px, 6vw, 72px); align-items: center; padding-block: clamp(36px, 7vw, 80px);
+}
+.eyebrow {
+  font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--accent); margin: 0 0 18px; font-weight: 500;
+}
+h1 {
+  font-family: var(--font-display); font-weight: 700; margin: 0;
+  font-size: clamp(3.1rem, 10.5vw, 6.6rem); line-height: 0.92; letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.lead { font-size: clamp(1.1rem, 2.4vw, 1.3rem); color: var(--ink-soft); max-width: 34ch; margin: 28px 0 0; }
+.lead strong { color: var(--ink); font-weight: 500; }
+.portrait { margin: 0; position: relative; }
+.portrait img {
+  display: block; width: 100%; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%;
+  background: var(--surface); border-radius: 4px;
+}
+.portrait::after {
+  content: ""; position: absolute; inset: auto 0 0 0; height: 14px; background: var(--band);
+  border-radius: 0 0 4px 4px;
+  -webkit-mask: none; mask: none;
+}
+
+/* border pattern taken from the collar of the blue panjabi in the photo */
+.trim {
+  height: 14px; border-block: 1px solid var(--rule);
+  background-color: var(--surface);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M2 12V2h10v8H6V6h2' fill='none' stroke='%231c3157' stroke-width='1.6'/%3E%3Cpath d='M16 12V2h10v8h-6V6h2' fill='none' stroke='%231c3157' stroke-width='1.6'/%3E%3C/svg%3E");
+  background-repeat: repeat-x; background-position: left center;
+}
+:root[data-theme="dark"] .trim { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M2 12V2h10v8H6V6h2' fill='none' stroke='%239cc977' stroke-width='1.6'/%3E%3Cpath d='M16 12V2h10v8h-6V6h2' fill='none' stroke='%239cc977' stroke-width='1.6'/%3E%3C/svg%3E"); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .trim { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M2 12V2h10v8H6V6h2' fill='none' stroke='%239cc977' stroke-width='1.6'/%3E%3Cpath d='M16 12V2h10v8h-6V6h2' fill='none' stroke='%239cc977' stroke-width='1.6'/%3E%3C/svg%3E"); }
+}
+
+/* fact sheet */
+.sheet { padding-block: clamp(40px, 7vw, 80px); display: grid; grid-template-columns: minmax(0, 0.6fr) minmax(0, 1.4fr); gap: clamp(24px, 6vw, 72px); }
+h2 { font-family: var(--font-display); font-weight: 500; font-size: 1.7rem; letter-spacing: -0.02em; margin: 0; line-height: 1.15; }
+.sheet p.note { color: var(--ink-soft); font-size: 0.98rem; margin: 12px 0 0; max-width: 28ch; }
+dl { margin: 0; border-top: 2px solid var(--ink); }
+.row { display: grid; grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); gap: 16px; padding-block: 18px; border-bottom: 1px solid var(--rule); align-items: baseline; }
+dt { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); }
+dd { margin: 0; font-family: var(--font-display); font-size: clamp(1.25rem, 3.2vw, 1.6rem); font-weight: 500; letter-spacing: -0.015em; font-variant-numeric: tabular-nums; }
+
+footer {
+  border-top: 1px solid var(--rule); padding-block: 24px 36px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between;
+  font-family: var(--font-mono); font-size: 0.76rem; color: var(--ink-soft); letter-spacing: 0.04em;
+}
+
+@media (max-width: 760px) {
+  .intro { grid-template-columns: minmax(0, 1fr); }
+  .portrait { order: -1; max-width: 340px; }
+  .sheet { grid-template-columns: minmax(0, 1fr); }
+  .bar nav { gap: 16px; }
+}
+@media (max-width: 420px) {
+  .row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .intro > * { animation: rise 0.6s ease-out both; }
+  .intro > *:nth-child(2) { animation-delay: 0.08s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+}
+</style>
+
+<div class="wrap">
+  <header class="bar">
+    <a class="mark" href="#top">Mridul Khan</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#details">Details</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="intro" id="about">
+      <div>
+        <p class="eyebrow">Student portfolio</p>
+        <h1>Mridul Khan</h1>
+        <p class="lead">I am in <strong>Class 10</strong>. I was born in <strong>2011</strong>. This is my personal website.</p>
+      </div>
+      <figure class="portrait">
+        <img src="mridul.jpg" alt="Mridul Khan standing outdoors under trees, wearing a navy blue panjabi with a patterned collar" width="960" height="1280">
+      </figure>
+    </section>
+  </main>
+
+  <div class="trim" role="presentation"></div>
+
+  <section class="sheet" id="details" aria-labelledby="details-title">
+    <div>
+      <h2 id="details-title">Details</h2>
+      <p class="note">The basics, in one place.</p>
+    </div>
+    <dl>
+      <div class="row"><dt>Name</dt><dd>Mridul Khan</dd></div>
+      <div class="row"><dt>Class</dt><dd>10</dd></div>
+      <div class="row"><dt>Born</dt><dd>2011</dd></div>
+      <div class="row"><dt>Occupation</dt><dd>Student</dd></div>
+    </dl>
+  </section>
+
+  <footer>
+    <span>Mridul Khan</span>
+    <span>Updated 11 December 2026</span>
+  </footer>
+</div>
